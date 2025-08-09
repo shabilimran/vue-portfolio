@@ -4,6 +4,7 @@ import Home from '../views/Home.vue'
 import About from '../views/About.vue'
 import Contact from '../views/Contact.vue'
 import Experience from '../views/Experience.vue'
+import Project from '../views/Project.vue'
 
 const router = createRouter({
   history: createWebHistory(),
@@ -33,11 +34,11 @@ const router = createRouter({
       component: Experience,
       name: 'Experience',
     },
-    // {
-    //   path: '/stack',
-    //   component: About,
-    //   name: 'About',
-    // },
+    {
+      path: '/project',
+      component: Project,
+      name: 'Project',
+    },
   ],
   linkActiveClass: 'active-link',
   linkExactActiveClass: 'exact-active-link',
