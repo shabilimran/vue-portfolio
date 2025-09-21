@@ -12,11 +12,7 @@
 </script>
 
 <template>
-  <div
-    class="relative inline-block group"
-    @mouseenter="showPopup = true"
-    @mouseleave="showPopup = false"
-  >
+  <div class="relative inline-block group" @click="showPopup = true">
     <!-- Badge -->
     <span
       class="bg-gray-100 dark:bg-gray-800 text-sm px-3 py-1 rounded-full text-gray-700 dark:text-gray-200 shadow-sm cursor-pointer"

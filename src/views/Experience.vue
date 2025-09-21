@@ -4,9 +4,18 @@
 
   const hardcodeData = ref([
     {
+      title: 'Full Stack Developer',
+      company: 'Sunway Digital Hub',
+      duration: 'August 2025 - Present',
+      description: `• Built modern UI in Vue 3
+                    • Collaborated with backend team
+                    • Led migration to TypeScript`,
+      logo: '/job_3.png',
+    },
+    {
       title: 'Cloud Developer',
       company: 'Ecloudvalley Technology Sdn Bhd',
-      duration: 'January 2023 - Present',
+      duration: 'January 2023 - August 2025',
       description: `• Built modern UI in Vue 3
                     • Collaborated with backend team
                     • Led migration to TypeScript`,

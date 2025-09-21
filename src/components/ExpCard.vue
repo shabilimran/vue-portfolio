@@ -14,13 +14,12 @@
 
     <!-- Hover Popup -->
 
-    <transition name="fade-scale">
+    <!-- <transition name="fade-scale">
       <Teleport to="body"
         ><div
           v-if="showPopup"
           class="z-50 fixed inset-0 m-auto w-1/2 bg-white border border-gray-200 rounded-xl shadow-2xl p-5 max-h-64 overflow-y-auto hover:overflow-y-auto"
-          @mouseenter="cancelClose"
-          @mouseleave="scheduleClose"
+          @click="scheduleClose"
         >
           <h4 class="text-lg font-semibold text-gray-800 mb-2">{{ title }} @ {{ company }}</h4>
           <p class="text-xs text-gray-500 mb-2">{{ duration }}</p>
@@ -29,7 +28,7 @@
           </p>
         </div></Teleport
       >
-    </transition>
+    </transition> -->
   </div>
 </template>
 

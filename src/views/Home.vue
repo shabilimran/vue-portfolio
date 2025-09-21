@@ -8,7 +8,7 @@
       <div class="w-px bg-gradient-to-t from-accent to-hover self-stretch"></div>
       <p class="text-xl text-text-primary dark:text-gray-300 max-w-xl px-10">
         I'm Shabil. I create fullstack web apps powered by
-        <span class="font-semibold text-primary">Vue</span>,
+        <span class="font-semibold text-primary">NodeJS, Vue, Angular</span>,
         <span class="font-semibold text-primary">Next.js</span>, and AWS serverless tech —
         beautiful, reliable, responsive and ready to scale applications.
       </p>
